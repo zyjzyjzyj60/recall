@@ -1,6 +1,6 @@
 # Recall 忆译
 
-[打开在线练习](https://zyjyzjzyj60.github.io/recall/)
+[打开在线练习](https://zyjzyjzyj60.github.io/recall/)
 
 支持双语对照、逐词填空、逐句回译和整篇默写。按空格或回车核对单词，答错后可以直接重新输入。错句本保留错误记录，连续独立答对三次的单词归入已掌握。
 
